@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Kader Sayacı</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>✨ Kader Sayacı</h1>
+  <p>Dileğini yaz:</p>
+  <textarea id="wish" placeholder="Dileğini buraya yaz..." rows="4" cols="50"></textarea>
+  <br><br>
+  <button onclick="startCountdown('sansli')">Şanslıyım</button>
+  <button onclick="startCountdown('kader')">Kadere Bırak</button>
+  <h2 id="countdown"></h2>
+  <p id="result"></p>
+  <h3>📜 Dilek Geçmişi</h3>
+  <ul id="history"></ul>
+
+  <audio id="music" src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
